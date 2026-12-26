@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Umidjon%20Esirgapov&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20developer%20%C2%B7%20Founder%20of%20INFOEDU&descSize=18&descAlignY=58" alt="Umidjon Esirgapov" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=200&section=header&text=Umidjon%20Esirgapov&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Infoedu.uz%20asoschisi%20va%20bosh%20muharriri&descSize=18&descAlignY=58" alt="Umidjon Esirgapov" width="100%" />
 
 <a href="https://infoedu.uz">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=620&lines=Building+education+platforms+for+Uzbekistan;Next.js+%C2%B7+NestJS+%C2%B7+Headless+WordPress;SMS+%26+USSD+infrastructure+on+Android;Telegram+bots+that+deliver+content+fast" alt="Typing SVG" />
@@ -10,7 +10,6 @@
   <a href="https://infoedu.uz"><img src="https://img.shields.io/badge/infoedu.uz-0f172a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="infoedu.uz" /></a>
   <a href="https://x.com/umidjon_e"><img src="https://img.shields.io/badge/@umidjon__e-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <img src="https://img.shields.io/badge/Jizzakh,_Uzbekistan-2563eb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-  <img src="https://img.shields.io/badge/Open_to_work-16a34a?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work" />
 </p>
 
 </div>
