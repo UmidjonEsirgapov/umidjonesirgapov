@@ -41,29 +41,6 @@ I build products for the Uzbek web — from content platforms that reach student
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>✉️ <a href="https://xabarli.uz">Xabarli.uz</a></h3>
-      <p>SaaS SMS platform for the Uzbek market. Clients top up a balance and send SMS via dashboard or REST API; messages go out through a fleet of Android gateway phones. Atomic wallet ledger with auto-refunds, SDKs for JS, Python and PHP. Built on top of TextBee (MIT).</p>
-      <p>
-        <img src="https://img.shields.io/badge/NestJS_11-e0234e?logo=nestjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47a248?logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/Redis_+_Bull-dc382d?logo=redis&logoColor=white" />
-        <img src="https://img.shields.io/badge/Next.js_16-000?logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Kotlin-7f52ff?logo=kotlin&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 <a href="https://edutalim.uz">EduTalim.uz</a></h3>
-      <p>Platform for university applicants: catalog of every university in Uzbekistan, grant and contract scores by program, a score-based recommendation engine and side-by-side comparison.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js_15-000?logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/React_19-149eca?logo=react&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind_4-06b6d4?logo=tailwindcss&logoColor=white" />
-        <img src="https://img.shields.io/badge/Apollo-311c87?logo=apollographql&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
       <h3>🎬 <a href="https://kinoxit.uz">Kinoxit.uz</a></h3>
       <p>IMDb-style movie database in Uzbek. Lazy seeding from TMDB on demand, automatic AI translation with Gemini, admin panel for reviewing translations, PWA and dynamic sitemaps.</p>
       <p>
@@ -103,8 +80,6 @@ I build products for the Uzbek web — from content platforms that reach student
 | --- | --- | --- |
 | [Kasallik.uz](https://kasallik.uz) | Health and medical reference portal in Uzbek | Next.js · Headless WordPress |
 | [@darslik_maktab_bot](https://t.me/darslik_maktab_bot) | Telegram bot delivering school textbooks for grades 1–11 | PHP · SQLite |
-| [Soft-key.uz](https://soft-key.uz) | Tech blog with a scrape → AI rewrite → Markdown content pipeline | Next.js · Gemini |
-| [iplex.uz](https://iplex.uz) | Educational portal (Russian-language) | Next.js |
 | LinkIndexing | Bulk URL submission to Google Indexing API from sitemaps | Node.js · Google APIs |
 
 </details>
